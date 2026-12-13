@@ -17,17 +17,17 @@ Built by [Huzaifa Ahmed Khan](https://github.com/Huzaifakhan020), with AI-assist
 | Now playing | Styles |
 |---|---|
 | ![Now playing](now-playing.png) | ![Styles](styles.png) |
-| **Backgrounds** | **Listening stats** |
+| Backgrounds | Listening stats |
 | ![Backgrounds](background.png) | ![Stats](stats.png) |
 
 Features
-- 20 lyric styles:** Cinematic, Neon, Ultra Minimal, Music Visualizer, Word Pop, Constellation, Vinyl, Aura, Karaoke, Typewriter and more
-- Backgrounds:** album artwork, solid, gradient, animated scenes and local live videos
-- Multi-monitor:** any number of screens, in sync
-- Screen border:** adjustable thickness, colour and rotation, with a beat-reactive glow
-- Timing tools:** click the current line, nudge by 0.5 s, or use the arrow keys
-- Scripts:** Hindi and Urdu in Roman, other languages in their original script
-- History and stats:** recently played songs and your top songs and artists of the week
+- 20 lyric styles: Cinematic, Neon, Ultra Minimal, Music Visualizer, Word Pop, Constellation, Vinyl, Aura, Karaoke, Typewriter and more
+- Backgrounds: album artwork, solid, gradient, animated scenes and local live videos
+- Multi-monitor: any number of screens, in sync
+- Screen border: adjustable thickness, colour and rotation, with a beat-reactive glow
+- Timing tools: click the current line, nudge by 0.5 s, or use the arrow keys
+- Scripts: Hindi and Urdu in Roman, other languages in their original script
+- History and stats: recently played songs and your top songs and artists of the week
 
 Supported players
 Spotify, browsers such as Chrome, Edge, Brave and Firefox (including YouTube), and other players that report to Windows media controls.
